@@ -7,9 +7,9 @@ import { motion, AnimatePresence } from "framer-motion";
 type MenuItem = { name: string; href: string };
 
 const navigation: MenuItem[] = [
-  { name: "Layanan", href: "#services" },
-  { name: "Tentang", href: "#about" },
-  { name: "Kontak", href: "#contact" },
+  { name: "Home", href: "/" },
+  { name: "Services", href: "#services" },
+  { name: "Contact", href: "#footer" },
 ];
 
 const MenuIcon = () => (
@@ -119,7 +119,7 @@ function MobileMenu({ open, onClose }: MobileMenuProps){
               ))}
 
               <a
-                href="#contact"
+                href="#Contact"
                 className="mt-4 rounded-lg bg-gradient-to-r from-blue-600 to-indigo-600 px-4 py-2 text-center font-semibold text-white shadow hover:bg-blue-500"
                 onClick={onClose}
               >

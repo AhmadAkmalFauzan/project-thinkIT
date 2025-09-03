@@ -4,7 +4,7 @@ import { FaInstagram, FaWhatsapp } from "react-icons/fa";
 
 const Footer = () => {
   return (
-    <footer className="bg-gray-900 text-gray-300">
+    <section id="footer" className="bg-gray-900 text-gray-300">
       <div className="max-w-7xl mx-auto px-6 py-12 grid gap-8 md:grid-cols-3">
         {/* Brand + Tagline */}
         <div>
@@ -51,7 +51,7 @@ const Footer = () => {
       <div className="border-t border-gray-700 py-4 text-center text-sm text-gray-500">
         © {new Date().getFullYear()} thinkIT. Semua hak cipta dilindungi.
       </div>
-    </footer>
+    </section>
   );
 };
 
